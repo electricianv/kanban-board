@@ -1,0 +1,17 @@
+.main {
+  flex-grow: 1;
+  padding: 24px; 
+  display: flex;
+  gap: 24px; 
+  overflow-x: auto;
+}
+
+
+/* Стили для экранов шириной 768px и меньше (планшеты и мобильные) */
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column; 
+    align-items: center;    
+    gap: 25px;              
+  }
+}

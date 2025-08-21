@@ -1,0 +1,39 @@
+.page {
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 640px;
+  padding: 16px;
+  box-sizing: border-box;
+  margin: 24px auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.closeButton {
+  font-size: 28px;
+  font-weight: 300;
+  text-decoration: none;
+  color: #888;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.description {
+  line-height: 1.6;
+  font-size: 18px;
+}

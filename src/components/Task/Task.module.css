@@ -1,0 +1,22 @@
+.task {
+  background-color: white;
+  border-radius: 5px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 2px rgba(9,30,66,.15);
+  cursor: pointer;
+  font-size: 18px; /* Точный размер шрифта из Figma */
+  min-height: 43px; /* Точная высота */
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
+
+.task:hover {
+  background-color: #f4f5f7;
+}
+
+.taskLink {
+  text-decoration: none;
+  color: inherit;
+}
